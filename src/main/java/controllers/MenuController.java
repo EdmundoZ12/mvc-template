@@ -29,7 +29,7 @@ public class MenuController {
     }
 
     private void abrirInscripcion() {
-        JOptionPane.showMessageDialog(vista, "Módulo en desarrollo");
+        new InscripcionController();
     }
 
     private void salir() {
